@@ -38,7 +38,7 @@ export default function Home() {
               />
             </div>
             <div className="flex flex-col">
-              <h1 className="text-sm font-bold leading-tight">Arduino Uno Simulator</h1>
+              <h1 className="text-sm font-bold leading-tight">Arduino Uno Simulator By Mr.Merdeka</h1>
               <p className="text-[10px] text-muted-foreground">
                 Tulis, jalankan, dan uji sketch Arduino langsung di browser
               </p>
