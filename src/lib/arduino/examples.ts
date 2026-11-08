@@ -252,7 +252,7 @@ void setup() {
   lcd.setCursor(0, 0);
   lcd.print("Hello, Arduino!");
   lcd.setCursor(0, 1);
-  lcd.print("Simulator Z.ai");
+  lcd.print("Simulator Mr.Merdeka");
 }
 
 void loop() {
@@ -791,11 +791,11 @@ void setup() {
   lcd.setCursor(0, 1);
   lcd.print("LCD I2C 20x4");
   lcd.setCursor(0, 2);
-  lcd.print("Simulator Z.ai");
+  lcd.print("Simulator Mr.Merdeka");
   lcd.setCursor(0, 3);
   lcd.print("Hello, World!");
 }
-
+ai
 void loop() {
   // Tidak ada apa-apa — tampilan statis
 }
